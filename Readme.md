@@ -14,6 +14,8 @@
 </picture></a>
 
 ![Kaggle × DeepMind Winner](https://img.shields.io/badge/Gemini_3_Hackathon-Overall_Track_Winner-7C3AED?style=for-the-badge)
+![Kaggle Expert](https://img.shields.io/badge/Kaggle-Competitions_Expert-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+![CASMI Silver](https://img.shields.io/badge/Enveda_%C3%97_Microsoft_CASMI_2026-Silver_Medal-94A3B8?style=for-the-badge)
 ![PyData](https://img.shields.io/badge/PyData_Global_2025-Speaker-22D3EE?style=for-the-badge)
 ![AI Alliance](https://img.shields.io/badge/Meta_%26_IBM-AI_Alliance-10B981?style=for-the-badge)
 
@@ -118,7 +120,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg">
-  <img src="assets/research-light.svg" alt="Research interests: General AI (reasoning, abstraction, transfer); Neuroscience-inspired AI (explainability); Dynamic Learning (robust models and new architectures)" width="100%">
+  <img src="assets/research-light.svg" alt="Research interests: General AI (reasoning, abstraction, transfer); Neuroscience-inspired AI (explainability); Dynamic Learning (robust models and new architectures); Adversarial ML and AI Security (model security, red-teaming, defense)" width="100%">
 </picture>
 
 <picture>
@@ -133,7 +135,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg">
-  <img src="assets/recognition-light.svg" alt="Recognition: Gemini 3 Hackathon winner; PyData Global speaker; Kaggle Benchmarks Resource Grant; Google TPU Research Cloud; AWS AI & ML Scholarship; REYES Research mentee at UC Berkeley" width="100%">
+  <img src="assets/recognition-light.svg" alt="Recognition: Gemini 3 Hackathon winner; Silver Medal in Enveda × Microsoft CASMI 2026 (260 of 7,275 teams); Bronze Medal in AI Agent Security (352 of 4,186 teams); Kaggle Competitions Expert, top 1.66% worldwide; PyData Global speaker; Kaggle Benchmarks Resource Grant; Google TPU Research Cloud; AWS AI & ML Scholarship; REYES Research mentee at UC Berkeley" width="100%">
 </picture>
 
 <details>
@@ -187,6 +189,7 @@ Special Prize, NeutriAI Mind of Pixel Challenge (2026) · Exoplanet Observer Rec
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square)](https://linkedin.com/in/niloydebbarmacpscr)
 [![Website](https://img.shields.io/badge/Website-Visit-brightgreen?style=flat-square)](https://www.niloydebbarma.work.gd/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-NiloyDebBarma-blue?style=flat-square)](https://www.kaggle.com/niloydebbarma)
+[![Medium](https://img.shields.io/badge/Medium-niloydebbarma-orange?style=flat-square&logo=medium)](https://niloydebbarma.medium.com/)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-NiloyDebBarma-yellow?style=flat-square)](https://huggingface.co/niloydebbarma)
 [![Email](https://img.shields.io/badge/Email-academicniloydebbarma@gmail.com-D14836?style=flat-square)](mailto:academicniloydebbarma@gmail.com)
 [![Calendly](https://img.shields.io/badge/Calendly-Meeting-006BFF?style=flat-square)](https://calendly.com/niloydebbarma)
